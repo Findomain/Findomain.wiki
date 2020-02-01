@@ -8,7 +8,7 @@ It's written in [Rust](https://rust-lang.org), a multi-paradigm system programmi
 
 ## Features
 
-* Subdomains monitoring: put data to Discord, Slack or Telegram webhooks.  See [Subdomains Monitoring](README.md#subdomains-monitoring) for more information.
+* Subdomains monitoring: put data to Discord, Slack or Telegram webhooks.  See [Subdomains Monitoring](https://medium.com/@edu4rdshl/subdomains-enumeration-what-is-how-to-do-it-monitoring-automation-using-webhooks-and-5e0a0c6d9127)  for more information.
 * Multi-thread support for API querying, it makes that the maximun time that Findomain will take to search subdomains for any target is 15 seconds (in case of API's timeout).
 * Parallel support for subdomains resolution, in good network conditions can resolv about 3.5k of subdomains per minute.
 * DNS over TLS support.
