@@ -1,1 +1,1 @@
-[Findomain Team](https://findomain.app), 2019-2021.
+&copy; 2021 [Findomain App](https://findomain.app).
