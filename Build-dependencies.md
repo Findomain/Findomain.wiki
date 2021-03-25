@@ -1,7 +1,22 @@
-In order to build Findomain from the source code, you need:
+The next dependencies are required to build Findomain:
 
-* [Rust](https://www.rust-lang.org/tools/install): The programming language with its toolchain to be able to compile the source code.
-* [Make](https://www.gnu.org/software/make): It is needed to compile one of the crates.
-* [Perl](https://www.perl.org/): It is needed to compile one of the crates.
+- [Rust](https://rust-lang.org/): to compile the source code because the tool was programmed in Rust.
+- [Perl](https://www.perl.org/): to build [openssl-sys](https://crates.io/crates/openssl-sys).
+- [Make](https://www.gnu.org/software/make): to build [openssl-sys](https://crates.io/crates/openssl-sys).
 
-**Note:** once you have compiled the tool, you can uninstall the packages mentioned above.
+The packages mentioned above are available on most linux distributions, use `$ your_package_manager install rust perl make`.
+
+For ArchLinux and ArchLinux-based distros:
+
+```
+# pacman -S --needed cargo make perl
+```
+
+For Debian and Debian-based distros:
+
+```
+# apt install cargo make perl
+```
+
+For Windows [TODO]
+
