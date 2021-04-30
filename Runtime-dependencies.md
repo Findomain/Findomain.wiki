@@ -3,7 +3,7 @@ The following dependencies are needed for some features to work, although they a
 - [PostgreSQL](https://www.postgresql.org/): for subdomains monitoring.
 - [Chrome](https://www.google.com/chrome/)/[Chromium](https://www.chromium.org/Home): for taking screenshots of websites.
 
-The packages mentioned above are available on most linux distributions, use `$ your_package_manager install postgresql chromium`.
+The packages mentioned above are available on most Linux distributions, use `$ your_package_manager install postgresql chromium`.
 
 For ArchLinux and ArchLinux-based distros:
 
@@ -18,4 +18,4 @@ For Debian and Debian-based distros:
 # apt install postgresql chromium
 ```
 
-For **Windows** follow the installation instructions in the projects website.
+For **Windows** follow the installation instructions on the project's website.
