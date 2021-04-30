@@ -2,7 +2,7 @@
 
 Findomain is a complete and cross-platform recon tool able to perform enumeration, discover live hosts, check HTTP status, monitor subdomains changes, and more.
 
-Findomain is written in Rust, a multi-paradigm system programming language focused on safety, especially safe concurrency.
+Findomain is written in [Rust](https://rust-lang.org), a multi-paradigm system programming language focused on safety, especially safe concurrency.
 
 ##  Key Features
 
