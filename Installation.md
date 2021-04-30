@@ -1,6 +1,6 @@
 ## Compiling from source
 
-If you want to compile Findomain from source, make you that you have the [build dependencies](https://github.com/Findomain/Findomain/wiki/Requirements) installed.
+If you want to compile Findomain from the source, make you that you have the [build dependencies](https://github.com/Findomain/Findomain/wiki/Requirements) installed.
 
 * Download the [latest stable release](https://github.com/Findomain/Findomain/releases/latest) or clone the Findomain repo, extract the files if needed and change the directory to the folder where the source code is located. Once that's done, execute in your terminal:
 
@@ -58,4 +58,4 @@ We make available precompiled binaries for different platforms which you just ha
 * [Aarch64](https://github.com/Edu4rdSHL/findomain/releases/latest/download/findomain-aarch64).
 * [ARMv7](https://github.com/Edu4rdSHL/findomain/releases/latest/download/findomain-rpi).
 
-For convenience it is recommended that you put the binary in the [PATH](https://en.wikipedia.org/wiki/PATH_(variable)) of your operating system with the file name `findomain`, that way you can just run `findomain` from anywhere.
+For convenience, it is recommended that you put the binary in the [PATH](https://en.wikipedia.org/wiki/PATH_(variable)) of your operating system with the file name `findomain`, that way you can just run `findomain` from anywhere.
