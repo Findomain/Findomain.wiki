@@ -4,7 +4,7 @@ The next dependencies are required to build Findomain:
 - [Perl](https://www.perl.org/): to build [openssl-sys](https://crates.io/crates/openssl-sys).
 - [Make](https://www.gnu.org/software/make): to build [openssl-sys](https://crates.io/crates/openssl-sys).
 
-The packages mentioned above are available on most linux distributions, use `$ your_package_manager install rust perl make`.
+The packages mentioned above are available on most Linux distributions, use `$ your_package_manager install rust perl make`.
 
 For ArchLinux and ArchLinux-based distros:
 
