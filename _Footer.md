@@ -1,1 +1,1 @@
-&copy; 2021 [Findomain App](https://findomain.app).
+&copy; 2022 [Findomain App](https://findomain.app).
